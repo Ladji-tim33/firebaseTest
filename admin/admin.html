@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Admin</title>
+  </head>
+  <body>
+    <h1>Bienvenue Admin</h1>
+    <form id="createUserForm">
+      <input
+        type="email"
+        id="newEmail"
+        placeholder="Email utilisateur"
+        required
+      />
+      <input
+        type="password"
+        id="newPassword"
+        placeholder="Mot de passe"
+        required
+      />
+      <select id="role">
+        <option value="user">Utilisateur</option>
+        <option value="admin">Admin</option>
+      </select>
+      <button type="submit">Créer utilisateur</button>
+    </form>
+
+    <script type="module" src="admin.js"></script>
+  </body>
+</html>
